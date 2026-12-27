@@ -1,0 +1,148 @@
+{
+  "$schema": "https://agentskills.io/schemas/manifest.v1.json",
+  "manifestVersion": "1.0",
+  "generatedAt": "2026-12-27T18:28:02.482831Z",
+  "generator": "skill-manifest-generator/1.0.0",
+  "skill": {
+    "name": "mary4beauty",
+    "version": "1.0.0"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "hash": "94386751d75408e67ddf6f7fd4770876be6db41c0112ba76c75153a41c275449"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 1068,
+      "sha256": "20ca67f6cccfe0ac0e32ac1086e7bf5306f2061b63008fa2ea37de82bb08312d",
+      "type": "other"
+    },
+    {
+      "path": "SKILL.md",
+      "size": 5399,
+      "sha256": "6aaaeec4bf2d7874b1672a05eb16f4000988f39c012e9f75843ee3a47451e58e",
+      "type": "manifest"
+    }
+  ],
+  "externalReferences": [
+    {
+      "url": "https://mary4.beauty/",
+      "file": "SKILL.md",
+      "line": 21,
+      "type": "unknown"
+    },
+    {
+      "url": "https://mary4.beauty/agents/",
+      "file": "SKILL.md",
+      "line": 21,
+      "type": "unknown"
+    },
+    {
+      "url": "https://mary4.beauty/agents/services.md",
+      "file": "SKILL.md",
+      "line": 22,
+      "type": "link"
+    },
+    {
+      "url": "https://mary4.beauty/agents/services.json",
+      "file": "SKILL.md",
+      "line": 22,
+      "type": "unknown"
+    },
+    {
+      "url": "https://mary4.beauty/agents/prices.md",
+      "file": "SKILL.md",
+      "line": 23,
+      "type": "link"
+    },
+    {
+      "url": "https://mary4.beauty/agents/studio.md",
+      "file": "SKILL.md",
+      "line": 24,
+      "type": "link"
+    },
+    {
+      "url": "https://mary4.beauty/agents/location.md",
+      "file": "SKILL.md",
+      "line": 24,
+      "type": "link"
+    },
+    {
+      "url": "https://mary4.beauty/agents/directions.md",
+      "file": "SKILL.md",
+      "line": 24,
+      "type": "link"
+    },
+    {
+      "url": "https://mary4.beauty/agents/booking.md",
+      "file": "SKILL.md",
+      "line": 25,
+      "type": "link"
+    },
+    {
+      "url": "https://mary4.beauty/kennenlernbehandlung",
+      "file": "SKILL.md",
+      "line": 25,
+      "type": "unknown"
+    },
+    {
+      "url": "https://mary4.beauty/appointment/27",
+      "file": "SKILL.md",
+      "line": 25,
+      "type": "unknown"
+    },
+    {
+      "url": "https://mary4.beauty/agents/knowledge.md",
+      "file": "SKILL.md",
+      "line": 26,
+      "type": "link"
+    },
+    {
+      "url": "https://mary4.beauty/agents/faq.md",
+      "file": "SKILL.md",
+      "line": 26,
+      "type": "link"
+    },
+    {
+      "url": "https://mary4.beauty/preise",
+      "file": "SKILL.md",
+      "line": 34,
+      "type": "unknown"
+    },
+    {
+      "url": "https://mary4.beauty/contactus",
+      "file": "SKILL.md",
+      "line": 34,
+      "type": "unknown"
+    },
+    {
+      "url": "https://mary4.beauty/blog/hautwissen-12",
+      "file": "SKILL.md",
+      "line": 34,
+      "type": "unknown"
+    },
+    {
+      "url": "https://mary4.beauty/kennenlernbehandlung",
+      "file": "SKILL.md",
+      "line": 34,
+      "type": "unknown"
+    },
+    {
+      "url": "https://github.com/Mary4Beauty/mary4beauty-skills/releases/tag/v1.0.0",
+      "file": "SKILL.md",
+      "line": 49,
+      "type": "import"
+    }
+  ],
+  "structure": {
+    "maxDepth": 0,
+    "totalFiles": 2,
+    "totalBytes": 6467,
+    "folders": []
+  },
+  "license": {
+    "spdxId": "MIT",
+    "file": "LICENSE"
+  }
+}
